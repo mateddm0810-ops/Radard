@@ -1,0 +1,14 @@
+C:\workspace\radard\obj\Debug\net10.0\radard.GeneratedMSBuildEditorConfig.editorconfig
+C:\workspace\radard\obj\Debug\net10.0\radard.AssemblyInfoInputs.cache
+C:\workspace\radard\obj\Debug\net10.0\radard.AssemblyInfo.cs
+C:\workspace\radard\obj\Debug\net10.0\radard.csproj.CoreCompileInputs.cache
+C:\workspace\radard\bin\Debug\net10.0\radard.exe
+C:\workspace\radard\bin\Debug\net10.0\radard.deps.json
+C:\workspace\radard\bin\Debug\net10.0\radard.runtimeconfig.json
+C:\workspace\radard\bin\Debug\net10.0\radard.dll
+C:\workspace\radard\bin\Debug\net10.0\radard.pdb
+C:\workspace\radard\obj\Debug\net10.0\radard.dll
+C:\workspace\radard\obj\Debug\net10.0\refint\radard.dll
+C:\workspace\radard\obj\Debug\net10.0\radard.pdb
+C:\workspace\radard\obj\Debug\net10.0\radard.genruntimeconfig.cache
+C:\workspace\radard\obj\Debug\net10.0\ref\radard.dll
